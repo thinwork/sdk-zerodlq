@@ -1,3 +1,24 @@
+# sdk-zerodlq
+
+## Objetivo
+SDK público do ZeroDLQ: clientes, exemplos e documentação para integração com o ZeroDLQ.
+
+## Imagem
+`ghcr.io/thinwork/sdk-zerodlq`
+
+## Visibilidade
+Público
+
+## Diretório local
+`C:\ZZ-DevThinwork\DEV\sdk\sdk-zerodlq`
+
+---
+Thinwork — devthinwork
+
+> Conteúdo migrado de `thinwork/zerodlq_sdk`.
+
+---
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/banner-escuro.svg">
   <img alt="ZeroDLQ: falhas de integração registradas, agrupadas e acompanhadas" src="docs/img/banner-claro.svg" width="100%">
